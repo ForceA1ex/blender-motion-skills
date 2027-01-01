@@ -1,0 +1,3 @@
+interface:
+  display_name: "Blender Loop Check"
+  short_description: "Check rigid loops, mesh closure and camera bounds"

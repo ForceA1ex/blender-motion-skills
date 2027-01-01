@@ -1,0 +1,3 @@
+interface:
+  display_name: "Blender Part Kit"
+  short_description: "Build editable rigid parts with Blender Python"

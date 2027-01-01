@@ -1,0 +1,3 @@
+interface:
+  display_name: "Blender Linkage"
+  short_description: "Animate connected rods and pistons in Blender"
